@@ -474,7 +474,7 @@
   <section class="vista" id="vMaqueta">
     <div class="panel-maq vl-ocultar" id="panelMaq">
       <div class="fila">
-        <div class="seg" id="cortes" role="group" aria-label="Nivel de la maqueta"><button data-h="todo" class="on">Completa</button><button data-h="st">Sótano</button><button data-h="pb">Planta baja</button><button data-h="pa">Planta alta</button></div>
+        <div class="seg" id="cortes" role="group" aria-label="Nivel de la maqueta"><button data-h="todo" class="on">Completa</button><button data-h="st">Sótano</button><button data-h="pb">Planta baja</button><button data-h="pa">Planta alta</button><button data-h="az">Roof garden</button></div>
         <button class="bt" id="btnVistaInicial" title="Volver a ver toda la casa"><span aria-hidden="true">⟲</span><span class="txt">Restablecer vista</span></button>
         <button class="bt" id="btnLimpiaMaq" title="Solo la maqueta, a toda la pantalla"><span aria-hidden="true">⤢</span><span class="txt">Pantalla completa</span></button>
       </div>
@@ -1134,7 +1134,7 @@ async function iniciarMaqueta() {
   if (!WEBGL_OK) { $('#maqCarga').textContent = 'Este navegador tiene apagado el 3D. Ábrelo en Chrome o Edge en una computadora o en los lentes; si ya estás en Chrome, ciérralo y vuelve a abrirlo.'; return; }   // nunca «Cargando…» para siempre (Arquitecto DEC, 24 dic)
   if (maqueta) return; maqueta = {}; window.__maq = maqueta;   // para diagnóstico desde la consola
   THREE ||= await import('three');
-  const m = await import('./maqueta.js?v=20261229a'); m.iniciar(THREE, $('#vMaqueta'), D, (maqueta.abrir360 = abrir360, maqueta)); maqueta.onCerrarSeccion = () => { document.body.classList.remove('en-seccion'); irA('vPlanta'); };
+  const m = await import('./maqueta.js?v=20261230r'); m.iniciar(THREE, $('#vMaqueta'), D, (maqueta.abrir360 = abrir360, maqueta)); maqueta.onCerrarSeccion = () => { document.body.classList.remove('en-seccion'); irA('vPlanta'); };
   maqueta.onSeccion = (a, b, v) => { document.body.classList.add('en-seccion'); document.querySelectorAll('nav button[data-v]').forEach((x) => x.classList.toggle('on', x.dataset.v === 'vPlanta')); OBS.marcado = { modo: 'seccion', a, b, voltear: v }; pintarObs(); };
 }
 // ------------------------------------------------------------------ rayar en la maqueta (David, 18 nov 19:14: «el cliente quiere rayar en el 3D»)

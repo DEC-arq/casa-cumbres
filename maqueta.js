@@ -628,7 +628,7 @@ float ruidoP(vec3 x) { vec3 i = floor(x), f = fract(x); f = f * f * (3.0 - 2.0 *
         pintaCorte(m);   // 12 dic: cara trasera negra al cortar
       });
     });
-    if (window.__vector) mod.traverse((o) => { if (o.isMesh) [].concat(o.material).forEach((m) => { if (!m.userData.vec && /PINTURA_BLANCA|PLAFON_BLANCO/.test(m.name) && m.emissive) { m.color.setRGB(0.88, 0.875, 0.865); m.emissive.setRGB(0.5, 0.5, 0.495); } }); });   // pretiles y azotea sin mapa de luz: también blancos
+    if (window.__vector) mod.traverse((o) => { if (o.isMesh) [].concat(o.material).forEach((m) => { if (!m.userData.vec && /PINTURA_BLANCA|PLAFON_BLANCO/.test(m.name) && m.emissive) { m.color.setRGB(0.88, 0.875, 0.865); m.emissive.setRGB(0.8, 0.8, 0.79); } }); });   // pretiles y azotea sin mapa de luz: también blancos
     esc.add(mod); modelo = mod;
     // 18 dic (Arquitecto DEC): sin basura en el fondo — fuera piezas sueltas lejos de la casa o más grandes que ella
     { const caja = new THREE.Box3(); mod.updateMatrixWorld(true); mod.traverse((o) => { if (o.isMesh && /^(Wall|Slab)\|/.test(o.name)) caja.expandByObject(o); });
@@ -830,7 +830,7 @@ float ruidoP(vec3 x) { vec3 i = floor(x), f = fract(x); f = f * f * (3.0 - 2.0 *
       esc.add(g); setInterval(() => { const t = performance.now() / 1000, cortada = corte.constant < 500, px = ren.domElement.clientHeight / (2 * Math.tan(cam.fov * Math.PI / 360));
         MT[3].depthTest = CAM.on || !cortada;   // con la maqueta cortada, la estrella se ve aunque la tape un muro
         g.children.forEach((p, i) => { if (CAM.on) estrellas[i].rotation.set(0, t * 1.6, 0); else estrellas[i].quaternion.copy(cam.quaternion);   // en la maqueta da la cara a quien mira
-          const y = p.position.y; p.visible = CAM.on || !cortada || (y < corte.constant && !g.children.some((q) => q.position.y > y + 1 && q.position.y < corte.constant));   // solo las del nivel que se ve
+          const y = p.position.y; p.visible = CAM.on || !cortada || (!(corte.constant > 6.35) && y < corte.constant && !g.children.some((q) => q.position.y > y + 1 && q.position.y < corte.constant));   // solo las del nivel que se ve
           p.scale.setScalar(CAM.on ? E : Math.max(E, 8.5 * cam.position.distanceTo(p.position) / (px * 0.18))); }); }, 40);   // desde lejos, mínimo 8.5 px (con 14 se veían muy grandes)
       const puntoEn = (ev) => { const r = ren.domElement.getBoundingClientRect(); ray.setFromCamera(new THREE.Vector2((ev.clientX - r.left) / r.width * 2 - 1, -(ev.clientY - r.top) / r.height * 2 + 1), cam);
         let mejor = null; g.children.forEach((p) => { if (!p.visible) return; const c = p.position.clone(); c.y += 0.42 * p.scale.y; if (PLANOS.some((q) => q.distanceToPoint(c) < 0)) return; const d = ray.ray.origin.distanceTo(c), px = ray.ray.distanceToPoint(c) / d;   // el punto es chico: basta tocar cerca
@@ -862,13 +862,13 @@ float ruidoP(vec3 x) { vec3 i = floor(x), f = fract(x); f = f * f * (3.0 - 2.0 *
     cont.querySelectorAll('#cortes button[data-h]').forEach((x) => x.classList.toggle('on', x === b));
     corte.constant = b.dataset.h === 'todo' ? 1000 : CORTES[b.dataset.h]; revisaCorte();
     // 18 dic (Arquitecto DEC): el corte horizontal se sube o baja en vivo con la barra; arranca a 1.20 m sobre el piso terminado
-    const piso = { pb: PISO_NIVEL.pb, pa: PISO_NIVEL.pa }[b.dataset.h];
+    const piso = PISO_NIVEL[b.dataset.h];
     barraAltura.hidden = piso == null;
     if (piso != null) { barraAltura.dataset.piso = piso; rangoAltura.value = Math.round((CORTES[b.dataset.h] - piso) * 100); txtAltura.textContent = (rangoAltura.value / 100).toFixed(2) + ' m'; }
   });
   const PISO_NIVEL = M.pisos_terminados || { pb: 0.506, pa: 3.8 };
   const barraAltura = document.createElement('div'); barraAltura.className = 'barra-altura'; barraAltura.hidden = true;
-  barraAltura.innerHTML = '<span>Altura de corte</span><input type="range" min="30" max="300" step="5" aria-label="Altura del corte horizontal sobre el piso"><b>1.20 m</b>';
+  barraAltura.innerHTML = '<span>Altura de corte</span><input type="range" min="30" max="330" step="5" aria-label="Altura del corte horizontal sobre el piso"><b>1.20 m</b>';
   barraAltura.style.cssText = 'position:absolute;left:12px;top:170px;z-index:5;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.92);border-radius:10px;padding:8px 12px;font:600 13px system-ui;color:#222;box-shadow:0 2px 8px rgba(0,0,0,.25)';
   cont.appendChild(barraAltura);
   const rangoAltura = barraAltura.querySelector('input'), txtAltura = barraAltura.querySelector('b');
@@ -918,7 +918,7 @@ float ruidoP(vec3 x) { vec3 i = floor(x), f = fract(x); f = f * f * (3.0 - 2.0 *
     const r = RANGOS[k]; NIV[0].constant = r ? -r[0] : 1000; NIV[1].constant = r ? r[1] : 1000; revisaCorte();
     cont.querySelectorAll('[data-nv]').forEach((b) => b.classList.toggle('on', b.dataset.nv === (r ? k : 'todos')));
   }
-  const botonesNivel = () => '<span class="sep-nv">Ver</span>' + [['todos', 'Todos'], ['st', 'Sótano'], ['pb', 'P. baja'], ['pa', 'P. alta'], ['az', 'Azotea']]
+  const botonesNivel = () => '<span class="sep-nv">Ver</span>' + [['todos', 'Todos'], ['st', 'Sótano'], ['pb', 'P. baja'], ['pa', 'P. alta'], ['az', 'Roof garden']]
     .filter(([k]) => k === 'todos' || RANGOS[k]).map(([k, t]) => `<button data-nv="${k}">${t}</button>`).join('');
   cont.addEventListener('click', (ev) => { const b = ev.target.closest('[data-nv]'); if (b) ponNivel(b.dataset.nv); });
   const barraCaja = document.createElement('div'); barraCaja.className = 'barra-seccion vl-ocultar';
@@ -1180,7 +1180,7 @@ float ruidoP(vec3 x) { vec3 i = floor(x), f = fract(x); f = f * f * (3.0 - 2.0 *
     const yLo = NIV[0].constant < 500 ? -NIV[0].constant - 0.05 : -Infinity, yHi = NIV[1].constant < 500 ? NIV[1].constant + 0.05 : Infinity;
     const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
     let h = ''; const puestas = [];
-    for (const [k, piso] of Object.entries({ st: -4.2, pb: -0.75, pa: 3.25 })) {   // NPT del ArchiCAD de Cumbres
+    for (const [k, piso] of Object.entries({ st: -4.2, pb: -0.75, pa: 3.25, az: 6.35 })) {   // NPT del ArchiCAD de Cumbres
       const N = D.niveles[k]; if (!N || !(piso + 1.5 >= yLo && piso + 1.5 <= yHi)) continue;
       for (const e of N.espacios || []) {
         if (e.vacio || e.rotulo === false || !e.poli) continue;
