@@ -1,0 +1,863 @@
+{
+ "niveles": [
+  {
+   "nombre": "Sótano",
+   "piso": -4.2
+  },
+  {
+   "nombre": "Planta baja",
+   "piso": -0.75
+  },
+  {
+   "nombre": "Planta alta",
+   "piso": 3.25
+  }
+ ],
+ "cielo": {
+  "imagen": "cielo_cumbres_paisaje.jpg"
+ },
+ "vidrio": {
+  "color": "#3a4145",
+  "opacidad": 0.22,
+  "reflejo": 1.3,
+  "por_nombre": [
+   {
+    "rx": "BARANDAL",
+    "color": "#050506",
+    "opacidad": 0.3
+   },
+   {
+    "rx": "DUCHA",
+    "color": "#dfe8e8",
+    "opacidad": 0.12
+   },
+   {
+    "rx": "MARIMBA",
+    "color": "#cfd8d8",
+    "opacidad": 0.14
+   }
+  ]
+ },
+ "pestanas_base": "../../../08_kit_presentador/sitio/",
+ "materiales_visor": {
+  "por_material": {
+   "BIM_Agua_-_Estanque": {
+    "modo": "agua",
+    "id": null,
+    "foto": null,
+    "agua": {
+     "preset": "piscina",
+     "nombre": "Agua turquesa como Vista Real (Arquitecto DEC, 23 dic)"
+    }
+   },
+   "REFRI_acero": {
+    "modo": "pbr",
+    "id": null,
+    "foto": null,
+    "filtro": "#5c5e61",
+    "rug": 0.32,
+    "nombre": "Acero oscuro grafito (Arquitecto DEC 23 dic: refrigerador más oscuro, metal)"
+   },
+   "FOTO_lamina_agua": {
+    "modo": "agua",
+    "id": null,
+    "foto": null,
+    "agua": {
+     "preset": "piscina",
+     "nombre": "Lámina de agua de los muros de la alberca, turquesa como el 360 (Arquitecto DEC, 24 dic)"
+    }
+   }
+  }
+ },
+ "reflejos_por_cuarto": {
+  "agua": {
+   "centro": [
+    51.66,
+    -0.45,
+    -70.3
+   ],
+   "intensidad": 1
+  }
+ },
+ "titulo": "Casa Cumbres · VR completo · nivel PN",
+ "glb": "cumbres_PN_v9.glb",
+ "inicio": {
+  "nombre": "recámara principal 1",
+  "pos": [
+   51.2,
+   3.25,
+   -60.2
+  ],
+  "mirar": [
+   48.2,
+   4.6,
+   -62.4
+  ]
+ },
+ "puntos": [
+  {
+   "nombre": "pn20-recamara-principal-1",
+   "pos": [
+    50.443,
+    3.25,
+    -60.975
+   ],
+   "mirar": [
+    47.772,
+    4.7,
+    -61.045
+   ]
+  },
+  {
+   "nombre": "pn21-recamara-principal-2",
+   "pos": [
+    55.579,
+    3.25,
+    -64.957
+   ],
+   "mirar": [
+    58.155,
+    4.7,
+    -65.975
+   ]
+  },
+  {
+   "nombre": "pn22-23-vestidor-bano-tina",
+   "pos": [
+    50.721,
+    3.25,
+    -63.9
+   ],
+   "mirar": [
+    53.509,
+    4.7,
+    -65.007
+   ]
+  },
+  {
+   "nombre": "pn24-sala-gamer",
+   "pos": [
+    57.35,
+    3.25,
+    -62.521
+   ],
+   "mirar": [
+    57.169,
+    4.7,
+    -59.958
+   ]
+  },
+  {
+   "nombre": "pn25-vestibulo-planta-alta",
+   "pos": [
+    52.693,
+    3.25,
+    -59.164
+   ],
+   "mirar": [
+    54.851,
+    4.7,
+    -57.359
+   ]
+  },
+  {
+   "nombre": "pn27-cuarto-lavado",
+   "pos": [
+    52.093,
+    3.25,
+    -53.729
+   ],
+   "mirar": [
+    51.152,
+    4.7,
+    -51.125
+   ]
+  },
+  {
+   "nombre": "pn28-bano",
+   "pos": [
+    53.75,
+    3.25,
+    -53.132
+   ],
+   "mirar": [
+    51.124,
+    4.7,
+    -51.681
+   ]
+  },
+  {
+   "nombre": "pn29-recamara-visitas",
+   "pos": [
+    55.271,
+    3.25,
+    -51.807
+   ],
+   "mirar": [
+    57.05,
+    4.7,
+    -53.801
+   ]
+  },
+  {
+   "nombre": "pn30-terraza-balcon",
+   "pos": [
+    49.657,
+    3.25,
+    -68.632
+   ],
+   "mirar": [
+    48.675,
+    4.7,
+    -66.057
+   ]
+  }
+ ],
+ "iluminacion": {
+  "modo": "horneada",
+  "tonemapping": "agx",
+  "exposicion": 1.5,
+  "exposicion_ev": 0.0,
+  "intensidad_lightmap": 53.6268,
+  "lightmap_srgb": true,
+  "lightmaps": {
+   "dia": {
+    "LUZ_PBV_escalera": "lm_v7/dia_PBV_escalera.jpg",
+    "LUZ_PBV_bano": "lm_v7/dia_PBV_bano.jpg",
+    "LUZ_PBV_despensa": "lm_v7/dia_PBV_despensa.jpg",
+    "LUZ_PBV_vestibulo": "lm_v7/dia_PBV_vestibulo.jpg",
+    "LUZ_PBV_estudio": "lm_v7/dia_PBV_estudio.jpg",
+    "LUZ_PBV_recamara-visitas": "lm_v7/dia_PBV_recamara-visitas.jpg",
+    "LUZ_PBV_alberca": "lm_v7/dia_PBV_alberca.jpg",
+    "LUZ_PBV_sala-alta": "lm_v7/dia_PBV_sala-alta.jpg",
+    "LUZ_PBV_sala-comedor-cocina": "lm_v7/dia_PBV_sala-comedor-cocina.jpg",
+    "LUZ_PBV_resto": "lm_v7/dia_PBV_resto.jpg",
+    "LUZ_pn21b-bano-recamara-2": "lm_v7/dia_pn21b-bano-recamara-2.jpg",
+    "LUZ_pn30-terraza-balcon": "lm_v7/dia_pn30-terraza-balcon.jpg",
+    "LUZ_pn28-bano": "lm_v9/dia_pn28-bano.jpg",
+    "LUZ_pn29-recamara-visitas": "lm_v9/dia_pn29-recamara-visitas.jpg",
+    "LUZ_pn27-cuarto-lavado": "lm_v7/dia_pn27-cuarto-lavado.jpg",
+    "LUZ_pn22-23-vestidor-bano-tina": "lm_v9/dia_pn22-23-vestidor-bano-tina.jpg",
+    "LUZ_pn25-vestibulo-planta-alta": "lm_v9/dia_pn25-vestibulo-planta-alta.jpg",
+    "LUZ_pn24-sala-gamer": "lm_v7/dia_pn24-sala-gamer.jpg",
+    "LUZ_pn21-recamara-principal-2": "lm_v7/dia_pn21-recamara-principal-2.jpg",
+    "LUZ_pn20-recamara-principal-1": "lm_v7/dia_pn20-recamara-principal-1.jpg",
+    "LUZ_escalera.001": "lm_v9/dia_escalera.jpg",
+    "LUZ_domo": "lm_v8/dia_domo.jpg",
+    "LUZ_bano-rec2": "lm_v8/dia_bano-rec2.jpg",
+    "LUZ_resto.001": "lm_v7/dia_resto.jpg",
+    "LUZ_muro-doble-altura": "lm_v9/dia_muro-doble-altura.jpg"
+   }
+  },
+  "entorno": "ambiente_reflejos.hdr",
+  "balance_base_K": 6500,
+  "materiales_sin_lightmap": [
+   "CAMPANA_cable_negro",
+   "FOTO_botella",
+   "FOTO_hoja_0",
+   "FOTO_hoja_1",
+   "FOTO_hoja_2",
+   "FOTO_laton_satin.001",
+   "FOTO_libro.001",
+   "FOTO_libro2",
+   "FOTO_madera_negra",
+   "FOTO_rojo_v",
+   "MARIMBA_acero_negro",
+   "MR_esmalte_fach",
+   "MR_libro_osc.001_pa2.005",
+   "MR_negro.001_pa2.007",
+   "MR_papel.001_pa2.006",
+   "MR_pasta.001_pa2.005",
+   "MR_robdes_fach",
+   "MR_wengue_pa1.001",
+   "MR_wengue_pa1.008",
+   "OC_linoliso",
+   "OC_linoliso.001",
+   "OC_linoliso.002",
+   "OC_linoliso.003",
+   "OC_linoliso.004",
+   "OC_linoliso.005",
+   "OC_linoliso.006",
+   "OC_linoliso.007",
+   "OC_linoliso.008",
+   "OC_linoliso.009",
+   "OC_linoliso.010",
+   "OC_linoliso.011",
+   "OC_linoliso.012",
+   "OC_maderacm.001",
+   "OC_maderacm.002",
+   "OC_maderacm.003",
+   "OC_maderacm.004",
+   "OC_maderacm.005",
+   "OC_maderacm.006",
+   "OC_maderacm.007",
+   "OC_maderacm.008",
+   "OC_maderacm.009",
+   "OC_maderacm.010",
+   "OC_maderacm.011",
+   "OC_maderacm.012",
+   "OC_negrob",
+   "OC_tubog"
+  ],
+  "luz_v7": {
+   "levante": 1.5,
+   "calor": 0.1,
+   "de": "lm v6 sin rehornear (24 dic)"
+  },
+  "muebles_unidos": true
+ },
+ "motor": {
+  "res": 2048,
+  "res_resto": 2048,
+  "muestras": 256,
+  "luz_por_zona": {
+   "pn21b-bano-recamara-2": {
+    "ev": 0.0,
+    "K": 6500,
+    "con": 1.0
+   },
+   "pn30-terraza-balcon": {
+    "ev": 0.0,
+    "K": 6500,
+    "con": 1.0
+   },
+   "pn28-bano": {
+    "ev": 0.0,
+    "K": 6500,
+    "con": 1.0
+   },
+   "pn29-recamara-visitas": {
+    "ev": 0.0,
+    "K": 6500,
+    "con": 1.0
+   },
+   "pn27-cuarto-lavado": {
+    "ev": 0.0,
+    "K": 6500,
+    "con": 1.0
+   },
+   "pn22-23-vestidor-bano-tina": {
+    "ev": 0.0,
+    "K": 6500,
+    "con": 1.0
+   },
+   "pn25-vestibulo-planta-alta": {
+    "ev": 0.0,
+    "K": 6500,
+    "con": 1.0
+   },
+   "pn24-sala-gamer": {
+    "ev": 0.0,
+    "K": 6500,
+    "con": 1.0
+   },
+   "escalera": {
+    "ev": 0.0,
+    "K": 6500,
+    "con": 1.0
+   },
+   "pn21-recamara-principal-2": {
+    "ev": 0.0,
+    "K": 6500,
+    "con": 1.0
+   },
+   "pn20-recamara-principal-1": {
+    "ev": 0.0,
+    "K": 6500,
+    "con": 1.0
+   },
+   "resto": {
+    "ev": 0.0,
+    "K": 6500,
+    "con": 1.0
+   }
+  },
+  "escala_lightmap": 0.05858
+ },
+ "agregados": [
+  "calle.glb",
+  "vista_PB_v4.glb"
+ ],
+ "puntos_360": [
+  {
+   "titulo": "Gym",
+   "zona": "S1-1-gym",
+   "nivel": "S1",
+   "pos": [
+    50.95,
+    -5.14,
+    -73.3
+   ],
+   "yaw": -0.9439,
+   "pano": "../360/01.webp",
+   "giro_pano": -4.0855
+  },
+  {
+   "titulo": "Cine",
+   "zona": "S1-2-cine",
+   "nivel": "S1",
+   "pos": [
+    50.12,
+    -4.78,
+    -66.45
+   ],
+   "yaw": 0.9665,
+   "pano": "../360/02.webp",
+   "giro_pano": -2.1751
+  },
+  {
+   "titulo": "Sala juegos",
+   "zona": "S1-3-sala-juegos",
+   "nivel": "S1",
+   "pos": [
+    55.1,
+    -4.2,
+    -60.2
+   ],
+   "yaw": 1.2776,
+   "pano": "../360/03.webp",
+   "giro_pano": -1.864
+  },
+  {
+   "titulo": "Terraza jardín",
+   "zona": "S1-45-terraza-jardin",
+   "nivel": "S1",
+   "pos": [
+    55.4,
+    -4.85,
+    -74.2
+   ],
+   "yaw": 0.1651,
+   "pano": "../360/04.webp",
+   "giro_pano": -2.9765
+  },
+  {
+   "titulo": "Tiliches",
+   "zona": "S1-6-tiliches",
+   "nivel": "S1",
+   "pos": [
+    48.85,
+    -5.14,
+    -64.85
+   ],
+   "yaw": 1.309,
+   "pano": "../360/05.webp",
+   "giro_pano": -1.8326
+  },
+  {
+   "titulo": "Cuarto tiliches",
+   "zona": "S1-7-cuarto-tiliches",
+   "nivel": "S1",
+   "pos": [
+    54.833,
+    -3.84,
+    -57.919
+   ],
+   "yaw": 3.0543,
+   "pano": "../360/06.webp",
+   "giro_pano": -0.0873
+  },
+  {
+   "titulo": "Baño",
+   "zona": "S1-8-bano",
+   "nivel": "S1",
+   "pos": [
+    53.229,
+    -3.84,
+    -56.143
+   ],
+   "yaw": 0.0,
+   "pano": "../360/07.webp",
+   "giro_pano": -3.1416
+  },
+  {
+   "titulo": "Alberca",
+   "zona": "alberca",
+   "nivel": "PB",
+   "pos": [
+    50.2,
+    -0.75,
+    -68.7
+   ],
+   "yaw": 0.6778,
+   "pano": "../360/08.webp",
+   "giro_pano": -2.4638
+  },
+  {
+   "titulo": "Alberca · junto al asador",
+   "zona": "alberca",
+   "nivel": "PB",
+   "pos": [
+    55.2,
+    -0.75,
+    -67.2
+   ],
+   "yaw": 0.7141,
+   "pano": "../360/09.webp",
+   "giro_pano": -2.4275
+  },
+  {
+   "titulo": "Alberca · atrás de las tumbonas",
+   "zona": "alberca",
+   "nivel": "PB",
+   "pos": [
+    47.9,
+    -0.75,
+    -66.8
+   ],
+   "yaw": -0.6135,
+   "pano": "../360/10.webp",
+   "giro_pano": -3.7551
+  },
+  {
+   "titulo": "Baño",
+   "zona": "bano",
+   "nivel": "PB",
+   "pos": [
+    51.746,
+    0.15,
+    -52.12
+   ],
+   "yaw": 0.0,
+   "pano": "../360/11.webp",
+   "giro_pano": -3.1416
+  },
+  {
+   "titulo": "Despensa",
+   "zona": "despensa",
+   "nivel": "PB",
+   "pos": [
+    56.5,
+    -0.75,
+    -58.6
+   ],
+   "yaw": -1.5708,
+   "pano": "../360/12.webp",
+   "giro_pano": -4.7124
+  },
+  {
+   "titulo": "Estudio",
+   "zona": "estudio",
+   "nivel": "PB",
+   "pos": [
+    49.15,
+    0.15,
+    -52.45
+   ],
+   "yaw": -2.5556,
+   "pano": "../360/13.webp",
+   "giro_pano": -5.6972
+  },
+  {
+   "titulo": "Recámara visitas",
+   "zona": "recamara-visitas",
+   "nivel": "PB",
+   "pos": [
+    57.5,
+    0.15,
+    -52.05
+   ],
+   "yaw": 0.7888,
+   "pano": "../360/14.webp",
+   "giro_pano": -2.3528
+  },
+  {
+   "titulo": "Sala · centro",
+   "zona": "sala-comedor-cocina",
+   "nivel": "PB",
+   "pos": [
+    51.5,
+    -0.75,
+    -56.0
+   ],
+   "yaw": 1.6352,
+   "pano": "../360/15.webp",
+   "giro_pano": -1.5064
+  },
+  {
+   "titulo": "Sala · esquina",
+   "zona": "sala-comedor-cocina",
+   "nivel": "PB",
+   "pos": [
+    52.4,
+    -0.75,
+    -54.45
+   ],
+   "yaw": 0.949,
+   "pano": "../360/16.webp",
+   "giro_pano": -2.1926
+  },
+  {
+   "titulo": "Comedor · junto a la mesa",
+   "zona": "sala-comedor-cocina",
+   "nivel": "PB",
+   "pos": [
+    52.4,
+    -0.75,
+    -59.45
+   ],
+   "yaw": -0.0,
+   "pano": "../360/17.webp",
+   "giro_pano": -3.1416
+  },
+  {
+   "titulo": "Comedor · alejado",
+   "zona": "sala-comedor-cocina",
+   "nivel": "PB",
+   "pos": [
+    50.0,
+    -0.75,
+    -63.4
+   ],
+   "yaw": -2.3349,
+   "pano": "../360/18.webp",
+   "giro_pano": -5.4765
+  },
+  {
+   "titulo": "Cocina · junto a la isla",
+   "zona": "sala-comedor-cocina",
+   "nivel": "PB",
+   "pos": [
+    57.6,
+    -0.75,
+    -61.5
+   ],
+   "yaw": 1.6476,
+   "pano": "../360/19.webp",
+   "giro_pano": -1.494
+  },
+  {
+   "titulo": "Circulación · entre isla y comedor",
+   "zona": "sala-comedor-cocina",
+   "nivel": "PB",
+   "pos": [
+    54.9,
+    -0.75,
+    -61.1
+   ],
+   "yaw": -1.3102,
+   "pano": "../360/20.webp",
+   "giro_pano": -4.4518
+  },
+  {
+   "titulo": "Vestíbulo",
+   "zona": "vestibulo",
+   "nivel": "PB",
+   "pos": [
+    53.464,
+    0.15,
+    -55.307
+   ],
+   "yaw": -3.0497,
+   "pano": "../360/21.webp",
+   "giro_pano": -6.1913
+  },
+  {
+   "titulo": "Recámara principal 1",
+   "zona": "pn20-recamara-principal-1",
+   "nivel": "PN",
+   "pos": [
+    51.2,
+    3.25,
+    -63.6
+   ],
+   "yaw": 2.3276,
+   "pano": "../360/22.webp",
+   "giro_pano": -0.814
+  },
+  {
+   "titulo": "Recámara principal 2",
+   "zona": "pn21-recamara-principal-2",
+   "nivel": "PN",
+   "pos": [
+    55.8,
+    3.25,
+    -65.1
+   ],
+   "yaw": -1.3111,
+   "pano": "../360/23.webp",
+   "giro_pano": -4.4527
+  },
+  {
+   "titulo": "Vestidor baño tina",
+   "zona": "pn22-23-vestidor-bano-tina",
+   "nivel": "PN",
+   "pos": [
+    53.2,
+    3.25,
+    -62.9
+   ],
+   "yaw": 0.0,
+   "pano": "../360/24.webp",
+   "giro_pano": -3.1416
+  },
+  {
+   "titulo": "Sala gamer",
+   "zona": "pn24-sala-gamer",
+   "nivel": "PN",
+   "pos": [
+    57.3,
+    3.25,
+    -61.75
+   ],
+   "yaw": -0.0798,
+   "pano": "../360/25.webp",
+   "giro_pano": -3.2214
+  },
+  {
+   "titulo": "Vestíbulo planta alta",
+   "zona": "pn25-vestibulo-planta-alta",
+   "nivel": "PN",
+   "pos": [
+    54.2,
+    3.25,
+    -56.5
+   ],
+   "yaw": 0.6109,
+   "pano": "../360/26.webp",
+   "giro_pano": -2.5307
+  },
+  {
+   "titulo": "Cuarto lavado",
+   "zona": "pn27-cuarto-lavado",
+   "nivel": "PN",
+   "pos": [
+    51.7,
+    3.25,
+    -53.7
+   ],
+   "yaw": 2.9631,
+   "pano": "../360/27.webp",
+   "giro_pano": -0.1785
+  },
+  {
+   "titulo": "Baño",
+   "zona": "pn28-bano",
+   "nivel": "PN",
+   "pos": [
+    53.75,
+    3.25,
+    -52.982
+   ],
+   "yaw": -1.9635,
+   "pano": "../360/28.webp",
+   "giro_pano": -5.1051
+  },
+  {
+   "titulo": "Recámara visitas",
+   "zona": "pn29-recamara-visitas",
+   "nivel": "PN",
+   "pos": [
+    55.6,
+    3.25,
+    -52.8
+   ],
+   "yaw": -1.5464,
+   "pano": "../360/29.webp",
+   "giro_pano": -4.688
+  },
+  {
+   "titulo": "Terraza · recámara principal 1",
+   "zona": "pn30-terraza-balcon",
+   "nivel": "PN",
+   "pos": [
+    49.0,
+    3.25,
+    -65.65
+   ],
+   "yaw": -0.0,
+   "pano": "../360/30.webp",
+   "giro_pano": -3.1416
+  },
+  {
+   "titulo": "Balcón · recámara principal 2",
+   "zona": "pn30-terraza-balcon",
+   "nivel": "PN",
+   "pos": [
+    55.9,
+    3.25,
+    -68.15
+   ],
+   "yaw": 1.5708,
+   "pano": "../360/31.webp",
+   "giro_pano": -1.5708
+  },
+  {
+   "titulo": "Recámara principal 1 · hacia la cama",
+   "zona": "pn20-recamara-principal-1",
+   "nivel": "PN",
+   "pos": [
+    50.9,
+    3.252,
+    -60.0
+   ],
+   "yaw": 0.8584,
+   "pano": "../360/32.webp",
+   "giro_pano": -2.2832
+  },
+  {
+   "titulo": "Baño recámara principal 1",
+   "zona": "pn22-23-vestidor-bano-tina",
+   "nivel": "PN",
+   "pos": [
+    52.55,
+    3.25,
+    -66.2
+   ],
+   "yaw": -2.1462,
+   "pano": "../360/33.webp",
+   "giro_pano": -5.2878
+  },
+  {
+   "titulo": "Alberca · terraza techada y comedor",
+   "zona": "alberca",
+   "nivel": "PB",
+   "pos": [
+    54.4,
+    -0.85,
+    -64.9
+   ],
+   "yaw": -1.0692,
+   "pano": "../360/34.webp",
+   "giro_pano": -4.2108
+  }
+ ],
+ "sitios_niveles": {
+  "propio": "PN",
+  "kit": true,
+  "PB": "../recorrido/index.html",
+  "PB_kit": "../recorrido/index.html",
+  "PN": "../PN/index.html",
+  "S1": "../S1/index.html"
+ },
+ "colision": {
+  "pasos": [
+   {
+    "nombre": "Escalera a roof",
+    "min": [
+     54.9,
+     55.24,
+     6.36
+    ],
+    "max": [
+     55.35,
+     56.2,
+     8.4
+    ]
+   }
+  ]
+ },
+ "quitar": [],
+ "minimapa_planos": {
+  "0": "../minimapa/sotano.jpg",
+  "1": "../minimapa/planta_baja.jpg"
+ },
+ "botones_ocultos": [
+  "btnSonido",
+  "btnIluminacion",
+  "btnMenu_piso",
+  "btnAyuda",
+  "btnHerramientas",
+  "btnRayarDictar"
+ ]
+}
