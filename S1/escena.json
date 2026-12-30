@@ -757,6 +757,7 @@
   "btnMenu_piso",
   "btnAyuda",
   "btnHerramientas",
-  "btnRayarDictar"
+  "btnRayarDictar",
+  "btnGuardarArq"
  ]
 }
